@@ -313,6 +313,7 @@ const projectData = {
             "Assets/Ouch.jpg"
         ]
     }
+    
     // Add project4, project5, etc. here following the same format
 };
 
