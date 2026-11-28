@@ -300,6 +300,18 @@ const projectData = {
             "Assets/KOPI-1.jpg",
             "Assets/KOPI-2.jpg"
         ]
+    },
+    project9: {
+        title: "Other Digital Art",
+        description: "Collection of my digital artworks.",
+        tags: ["Art", "Procreate"],
+        link: 
+        images: [
+            "Assets/Pikmin.jpg",
+            "Assets/DogHand.jpg",
+            "Assets/OCDesign.png",
+            "Assets/Ouch.jpg"
+        ]
     }
     // Add project4, project5, etc. here following the same format
 };
