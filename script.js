@@ -305,7 +305,7 @@ const projectData = {
         title: "Other Digital Art",
         description: "Collection of my digital artworks.",
         tags: ["Art", "Procreate"],
-        link: 
+        link: ,
         images: [
             "Assets/Pikmin.jpg",
             "Assets/DogHand.jpg",
